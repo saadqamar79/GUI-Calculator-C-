@@ -1,0 +1,10 @@
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\bin\Debug\GuiCalculator.exe.config
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\bin\Debug\GuiCalculator.exe
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\bin\Debug\GuiCalculator.pdb
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.csproj.AssemblyReference.cache
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.Form1.resources
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.Properties.Resources.resources
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.csproj.GenerateResource.cache
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.csproj.CoreCompileInputs.cache
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.exe
+C:\Users\5-5-2025\Desktop\Saad Csharp\GuiCalculator\obj\Debug\GuiCalculator.pdb
